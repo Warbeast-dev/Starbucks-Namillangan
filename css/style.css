@@ -1,0 +1,360 @@
+:root {
+    --starbucks-green: #00704A;
+    --starbucks-dark-green: #036635;
+    --starbucks-cream: #F5F3E7;
+    --starbucks-brown: #3E2723;
+    --starbucks-light-gray: #f2f2f2;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    width: 100vw;
+    overflow-x: hidden;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--starbucks-brown);
+    background-color: var(--starbucks-cream);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.content-wrapper {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+    max-width: 100vw;
+    box-sizing: border-box;
+    position: relative;
+}
+
+.navbar {
+    background-color: var(--starbucks-green) !important;
+    padding: 10px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    width: 100%;
+    flex-shrink: 0;
+}
+
+.navbar-brand img {
+    border-radius: 50%;
+}
+
+.navbar .nav-link {
+    font-weight: 500;
+    font-size: 1.1rem;
+    padding: 0.5rem 1rem;
+    transition: color 0.3s ease;
+}
+
+.navbar .nav-link:hover {
+    color: var(--starbucks-light-gray) !important;
+}
+
+.auth-buttons .btn {
+    margin-left: 10px;
+}
+
+footer {
+    background-color: var(--starbucks-brown) !important;
+    color: white;
+    padding: 20px 0;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: var(--starbucks-green);
+}
+
+.login-card {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    width: 100%;
+    text-align: left;
+    margin: auto;
+    flex-shrink: 0;
+}
+
+.login-card h3 {
+    color: var(--starbucks-green);
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+.login-card .form-control:focus {
+    border-color: var(--starbucks-green);
+    box-shadow: 0 0 0 0.25rem rgba(0, 112, 74, 0.25);
+}
+
+.login-card .btn-success {
+    background-color: var(--starbucks-green);
+    border-color: var(--starbucks-green);
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+    width: 100%;
+    display: block;
+}
+
+.login-card .btn-success:hover {
+    background-color: var(--starbucks-dark-green);
+    border-color: var(--starbucks-dark-green);
+}
+
+.product {
+    background-color: #fff;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.2s ease-in-out;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.product:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+.product img {
+  width: 120px;
+  height: 120px;
+  margin-bottom: 1rem;
+  border-radius: 50%;
+  border: 3px solid var(--starbucks-green);
+  object-fit: cover;
+}
+
+.product h5 {
+    color: var(--starbucks-brown);
+    font-weight: bold;
+    margin-bottom: 10px;
+    font-size: 1.25rem;
+}
+
+.product p {
+    font-size: 0.95rem;
+    color: #555;
+    flex-grow: 1;
+}
+
+.product-price {
+    font-weight: bold;
+    color: var(--starbucks-green);
+    font-size: 1.1rem;
+    display: block;
+    margin-top: 10px;
+}
+
+.owner-picture {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid var(--starbucks-green);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.text-starbucks-green {
+    color: var(--starbucks-green) !important;
+}
+
+#loading-screen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: var(--starbucks-cream);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    transition: opacity 0.5s ease-out, visibility 0.5s ease-out;
+}
+
+#loading-screen.hidden {
+    opacity: 0;
+    visibility: hidden;
+}
+
+.spinner-border.text-success {
+    color: var(--starbucks-green) !important;
+}
+
+.hero-section {
+    background: url('https://about.starbucks.com/uploads/2025/07/Starbucks-Strato-Frappuccino.png') no-repeat center center;
+    background-size: cover;
+    background-position: center;
+    background-attachment: scroll;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 150px 0;
+    min-height: 400px;
+}
+
+/* Removed the ::before pseudo-element that created the dark overlay */
+
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 90%;
+    width: 100%;
+    box-sizing: border-box;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.hero-section h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.hero-section p {
+    font-size: 1.3rem;
+    margin-bottom: 2rem;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hero-section .btn {
+    font-size: 1.1rem;
+    padding: 10px 25px;
+    border-radius: 30px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.home-about-section {
+    background-color: white;
+    padding: 60px 0;
+    text-align: center;
+    margin-top: 3rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+@media (max-width: 768px) {
+    .hero-section {
+        padding: 40px 0;
+        min-height: 300px;
+    }
+
+    .hero-section h1 {
+        font-size: 1.4rem;
+    }
+
+    .hero-section p {
+        font-size: 0.8rem;
+    }
+
+    .hero-section .btn {
+        font-size: 0.75rem;
+        padding: 6px 15px;
+    }
+
+    .product h5 {
+        font-size: 1.1rem;
+    }
+
+    .product p {
+        font-size: 0.85rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-section {
+        padding: 25px 0;
+        min-height: 160px;
+        background-position: center;
+    }
+
+    .hero-content {
+        padding: 0 10px;
+    }
+
+    .hero-section h1 {
+        font-size: 0.7rem;
+    }
+
+    .hero-section p {
+        font-size: 0.55rem;
+        margin-bottom: 0.8rem;
+    }
+
+    .hero-section .btn {
+        font-size: 0.65rem;
+        padding: 5px 10px;
+    }
+
+    .product h5 {
+        font-size: 0.95rem;
+    }
+
+    .product p {
+        font-size: 0.75rem;
+    }
+}
+
+@media (max-width: 375px) {
+    .hero-section {
+        padding: 15px 0;
+        min-height: 120px;
+    }
+
+    .hero-content {
+        padding: 0 5px;
+    }
+
+    .hero-section h1 {
+        font-size: 0.55rem;
+    }
+
+    .hero-section p {
+        font-size: 0.35rem;
+        margin-bottom: 0.3rem;
+    }
+
+    .hero-section .btn {
+        font-size: 0.45rem;
+        padding: 3px 6px;
+    }
+
+    .product h5 {
+        font-size: 0.8rem;
+    }
+
+    .product p {
+        font-size: 0.6rem;
+    }
+}

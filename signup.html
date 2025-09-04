@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up - Starbucks</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <style>
+      .login-card {
+        max-width: 400px;
+        width: 90%;
+        padding: 2rem;
+        border-radius: 0.5rem;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        background-color: #fff;
+      }
+      .login-card .form-label {
+        font-weight: bold;
+      }
+      .login-card .form-control {
+        border-color: var(--starbucks-green);
+      }
+      .login-card .btn-success {
+        background-color: var(--starbucks-green);
+        border-color: var(--starbucks-green);
+        width: 100%;
+        padding: 0.75rem;
+        font-size: 1.1rem;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="loading-screen">
+        <h1 style="color: var(--starbucks-green); margin-bottom: 20px;">Starbucks</h1>
+        <img src="https://static.vecteezy.com/system/resources/previews/022/636/379/non_2x/starbucks-logo-starbucks-icon-transparent-free-png.png" alt="Starbucks Logo" height="120" class="mb-3">
+        <p class="lead text-center" style="color: var(--starbucks-brown); margin-top: 20px; font-size: 1.2rem;">Where every sip tells a story.</p>
+        <div class="spinner-border text-success mt-4" role="status">
+            <span class="visually-hidden">Loading...</span>
+        </div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="index.html">
+          <img
+            src="https://static.vecteezy.com/system/resources/previews/022/636/379/non_2x/starbucks-logo-starbucks-icon-transparent-free-png.png"
+            alt="Starbucks Logo"
+            height="60"
+            class="me-2"
+          />
+          Starbucks
+        </a>
+      </div>
+    </nav>
+
+    <div class="content-wrapper">
+      <div class="login-card">
+        <h3 class="text-center mb-4 text-starbucks-green">Create Your Account</h3>
+        <form id="signupForm">
+          <div class="mb-3">
+            <label for="signupUsername" class="form-label">Username</label>
+            <input type="text" class="form-control" id="signupUsername" required />
+          </div>
+          <div class="mb-3">
+            <label for="signupPassword" class="form-label">Password</label>
+            <input
+              type="password"
+              class="form-control"
+              id="signupPassword"
+              required
+            />
+          </div>
+          <div class="mb-3">
+            <label for="confirmPassword" class="form-label">Confirm Password</label>
+            <input
+              type="password"
+              class="form-control"
+              id="confirmPassword"
+              required
+            />
+          </div>
+          <button type="submit" class="btn btn-success mt-3">Sign Up</button>
+        </form>
+        <p class="mt-3 text-center">Already have an account? <a href="index.html" class="text-starbucks-green text-decoration-none">Login here</a></p>
+      </div>
+    </div>
+    <footer
+      class="bg-dark text-white text-center py-4 mt-5"
+      style="background-color: var(--starbucks-brown) !important"
+    >
+      <div class="container">
+        <p>&copy; 2025 Starbucks Philippines by Glenn Cyrus Bongat. All rights reserved.</p>
+        <p>
+          <a href="about.html" class="text-white text-decoration-none mx-2"
+            >About Us</a
+          >
+          |
+          <a href="products.html" class="text-white text-decoration-none mx-2"
+            >Our Products</a
+          >
+          |
+          <a
+            href="privacy-policy.html"
+            class="text-white text-decoration-none mx-2"
+            >Privacy Policy</a
+          >
+        </p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
